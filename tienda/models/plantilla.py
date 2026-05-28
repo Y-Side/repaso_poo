@@ -12,7 +12,7 @@ class ItemAlquiler(ABC):
         self.__genero = genero
         self.__disponible = True
     
-    #getters
+    #Metodos getters para obtener el valor de las variables de cada objeto
     def get_productoId(self):
         return self.__productoId
     def get_titulo(self):
@@ -24,7 +24,7 @@ class ItemAlquiler(ABC):
     def get_genero(self):
         return self.__genero
     
-    #setters
+    #Metodos setters para asignarle un valor a cada variable de cada objeto
     def set_genero(self, genero: str):
         self.__genero = genero
     def set_disponible(self, disponible: bool):
