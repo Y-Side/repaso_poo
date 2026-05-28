@@ -1,5 +1,6 @@
 from abc import ABC, abstractmethod
 class ItemAlquiler(ABC):
+    # Atributos privados para aplicar el encapsulamiento y proteger el estado de los objetos
     __productoId: int
     __genero: str
     __titulo: str
@@ -11,8 +12,8 @@ class ItemAlquiler(ABC):
         self.__precio = precio
         self.__genero = genero
         self.__disponible = True
-    
-    #Metodos getters para obtener el valor de las variables de cada objeto
+
+    #Metodos getters para obtener el valor de los atributos de cada objeto
     def get_productoId(self):
         return self.__productoId
     def get_titulo(self):
@@ -23,8 +24,8 @@ class ItemAlquiler(ABC):
         return self.__disponible
     def get_genero(self):
         return self.__genero
-    
-    #Metodos setters para asignarle un valor a cada variable de cada objeto
+
+    #Metodos setters para asignarle un valor a cada atributo de cada objeto
     def set_genero(self, genero: str):
         self.__genero = genero
     def set_disponible(self, disponible: bool):
